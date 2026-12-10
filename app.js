@@ -18,7 +18,7 @@
     }, 2600);
   }
 
-  // Helper: Copy text using execCommand fallback
+  // Helper: Copy text using Clipboard API with execCommand fallback
   function copyTextToClipboard(text, successMsg) {
     if (navigator.clipboard && window.isSecureContext) {
       navigator.clipboard.writeText(text).then(() => {
@@ -120,147 +120,147 @@
     observer.observe(metricsSection);
   }
 
-  // 5. Previous Cohort Retrospective Data (17 photos across 4 categories, local assets)
+  // 5. Previous Cohort Retrospective Data (17 real photos across 4 categories)
   const retroItems = [
     // 工作坊紀實 (4)
     {
       id: 1,
       category: 'workshop',
       categoryLabel: '工作坊紀實',
-      title: '三天全英工作坊與設計思考商業議題拆解',
-      desc: '四地學員於吉隆坡訓練中心進行全英文角色互換與商業議題拆解，聚焦東南亞真實產業需求。',
-      img: './assets/images/retro-01.png'
+      title: '全英文互動引導：跨文化破冰與思維解鎖',
+      desc: '講師手持魔術方塊走入小組桌邊互動引導，在全英文交流氛圍中打破語言隔閡，激發學員最大潛能。',
+      img: './assets/images/retro-01.jpg'
     },
     {
       id: 2,
       category: 'workshop',
       categoryLabel: '工作坊紀實',
-      title: '業師一對一商業模式診斷（Mentor Clinic）',
-      desc: '馬來西亞資深產業顧問進駐指導，針對各組提案的市場規模、營收邏輯與在地可行性提出犀利回饋。',
-      img: './assets/images/retro-02.png'
+      title: '圓桌深度對談：4C 職場核心能力與跨國視角交流',
+      desc: '台灣與馬來西亞學員圍坐圓桌進行全英文焦點座談，針對職場態度、跨文化溝通用心聆聽並交換觀點。',
+      img: './assets/images/retro-02.jpg'
     },
     {
       id: 3,
       category: 'workshop',
       categoryLabel: '工作坊紀實',
-      title: '全英文商業簡報敘事與跨文化表達工作坊',
-      desc: '從不敢開口到流暢傳達觀點，學習高影響力英文簡報結構，將洞察轉化為具說服力的提案。',
-      img: './assets/images/retro-03.png'
+      title: 'Day 2 跨國工作坊全體學員與師長合影',
+      desc: '完成高密度全日英文工作坊後，台馬青年與師長手持基金會手舉牌於吉隆坡研習會場留下燦爛合影。',
+      img: './assets/images/retro-03.jpg'
     },
     {
       id: 4,
       category: 'workshop',
       categoryLabel: '工作坊紀實',
-      title: '決賽日 Final Pitch 跨國總決選',
-      desc: '跨國混合隊伍站上總決賽舞台，迎接評審團全英文問答挑戰，展現 9 天密集共創的最高水準。',
-      img: './assets/images/retro-04.png'
+      title: '商業議題拆解與結構化簡報實戰課',
+      desc: '講師深入剖析商業問題框架，四地學員全神貫注聆聽並即時筆記，為後續團隊實作奠定清晰思考脈絡。',
+      img: './assets/images/retro-04.jpg'
     },
     // 團隊合作課程 (6)
     {
       id: 5,
       category: 'teamwork',
       categoryLabel: '團隊合作課程',
-      title: '四地青年破冰與跨文化溝通工作坊',
-      desc: '台灣、香港、新加坡、馬來西亞學員首日集結，透過互動任務認識彼此文化背景與協作習慣。',
-      img: './assets/images/retro-05.png'
+      title: '跨文化結構協作：報紙高塔與承重橋動手共創',
+      desc: '台馬學員圍在桌前並肩捲製報紙主樑與紙膠帶固定節點，在分秒必爭的任務中快速建立雙向溝通默契。',
+      img: './assets/images/retro-05.jpg'
     },
     {
       id: 6,
       category: 'teamwork',
       categoryLabel: '團隊合作課程',
-      title: '建高塔與承重橋靜音挑戰：雙向回饋協作課',
-      desc: '在限時靜音建塔與承重橋挑戰中體會清晰討論框架與雙向回饋的重要性，破除單向指令盲點。',
-      img: './assets/images/retro-06.png'
+      title: '限時高塔挑戰（Newspaper Tower Challenge）衝刺',
+      desc: '倒數最後 4 分鐘！組員分工合作穩住底座並加高塔身，直逼天花板高度展現驚人的執行力與臨場應變。',
+      img: './assets/images/retro-06.jpg'
     },
     {
       id: 7,
       category: 'teamwork',
       categoryLabel: '團隊合作課程',
-      title: '敏捷試錯與「慶賀失敗」創新思維工作坊',
-      desc: '在跨文化夥伴營造的支持氛圍中勇於試錯迭代，從每一次測試失敗中提煉創新解方。',
-      img: './assets/images/retro-07.png'
+      title: '高塔結構抗震測試：在試錯中驗證團隊解方',
+      desc: '吉隆坡天際線窗景前，講師現場搖晃桌面進行結構穩定度測試，學員緊張又興奮地見證團隊共創成果。',
+      img: './assets/images/retro-07.jpg'
     },
     {
       id: 8,
       category: 'teamwork',
       categoryLabel: '團隊合作課程',
-      title: '深夜原型製作與服務藍圖視覺迭代',
-      desc: '決賽前夕各組並肩作戰，反覆微調服務藍圖（Service Blueprint）與全英文簡報節奏。',
-      img: './assets/images/retro-08.png'
+      title: '竹籤與紅線桁架節點：精密分工與工程結構思維',
+      desc: '運用竹籤、紅線與報紙捲構築承重橋桁架細節，每位成員各司其職，將創意構想轉化為穩固實體結構。',
+      img: './assets/images/retro-08.jpg'
     },
     {
       id: 9,
       category: 'teamwork',
       categoryLabel: '團隊合作課程',
-      title: '領導力反思與臨時 Leader 臨場應變挑戰',
-      desc: '透過領導力情境挑戰與同儕結構化回饋，淬鍊換位思考、傾聽引導與團隊管理思維。',
-      img: './assets/images/retro-09.png'
+      title: '有限資源盤點與成本效益控管演練',
+      desc: '整齊分類剩餘的竹籤、吸管、紙膠帶與報紙耗材，從實作中體會專案資源配置與精實迭代的重要性。',
+      img: './assets/images/retro-09.jpg'
     },
     {
       id: 10,
       category: 'teamwork',
       categoryLabel: '團隊合作課程',
-      title: '結業之夜四地代表隊榮耀合影',
-      desc: '歷經 9 天並肩衝刺後頒發結訓證書，台灣、香港、新加坡與馬來西亞學員留下最熱血的青春見證。',
-      img: './assets/images/retro-10.png'
+      title: '跨桌承重橋成功架設！跨國團隊歡樂大合照',
+      desc: '歷經多次試錯與「慶賀失敗」的調整後，成功架起橫跨兩桌的報紙承重橋，全體組員在作品前開心合影。',
+      img: './assets/images/retro-10.jpg'
     },
     // 企業參訪回顧 (2)
     {
       id: 11,
       category: 'company',
       categoryLabel: '企業參訪回顧',
-      title: 'POS Malaysia 智慧物流與永續營運參訪',
-      desc: '走進馬來西亞國家郵政 POS Malaysia，深入觀察「科技 × 永續 × 以人為本」的企業轉型文化。',
-      img: './assets/images/retro-11.png'
+      title: 'POS Malaysia 馬來西亞國家郵政總部參訪',
+      desc: '走進百年企業 POS Malaysia 經典紅黃郵筒展示區，深入觀察「科技 × 永續 × 以人為本」的數位物流轉型。',
+      img: './assets/images/retro-11.jpg'
     },
     {
       id: 12,
       category: 'company',
       categoryLabel: '企業參訪回顧',
-      title: '雙威大學（Sunway University）與 eLearningMinds 參訪',
-      desc: '深入參訪雙威大學創業生態系與數位學習企業 eLearningMinds，開拓對未來教育與東協創新的想像。',
-      img: './assets/images/retro-12.png'
+      title: 'CloudMile 萬里雲吉隆坡辦公室與雲端科技參訪',
+      desc: '參訪亞洲領先雲端與 AI 服務商 CloudMile 萬里雲吉隆坡據點，與第一線團隊交流東南亞數位轉型實戰趨勢。',
+      img: './assets/images/retro-12.jpg'
     },
     // 文化體驗足跡 (5)
     {
       id: 13,
       category: 'culture',
       categoryLabel: '文化體驗足跡',
-      title: '吉隆坡雙子星塔（Petronas Twin Towers）城市地標探索',
-      desc: '走訪吉隆坡最具代表性的現代化天際線，感受馬來西亞多元經濟蓬勃發展的城市脈動。',
-      img: './assets/images/retro-13.png'
+      title: '皇家雪蘭莪錫鑞雙子星塔裝置藝術合影',
+      desc: '走訪皇家雪蘭莪展館，在由數千個錫鑞杯堆疊而成的吉隆坡雙子星塔藝術地標前留下青春紀念。',
+      img: './assets/images/retro-13.jpg'
     },
     {
       id: 14,
       category: 'culture',
       categoryLabel: '文化體驗足跡',
-      title: '黑風洞（Batu Caves）彩虹階梯與印度教文化巡禮',
-      desc: '攀登彩虹階梯探索石灰岩洞穴神廟，體驗馬來西亞多元宗教共存的獨特歷史底蘊。',
-      img: './assets/images/retro-14.png'
+      title: '黑風洞（Batu Caves）彩虹階梯與多元宗教巡禮',
+      desc: '造訪吉隆坡知名文化聖地黑風洞，在壯麗金色神像與 272 級彩虹階梯前感受大馬多元文化底蘊。',
+      img: './assets/images/retro-14.jpg'
     },
     {
       id: 15,
       category: 'culture',
       categoryLabel: '文化體驗足跡',
-      title: '皇家雪蘭莪錫蠟館（Royal Selangor）工藝體驗',
-      desc: '參訪百年錫蠟工藝館並認識傳統工藝如何轉型國際精品品牌。',
-      img: './assets/images/retro-15.png'
+      title: '皇家雪蘭莪錫蠟館（Royal Selangor）巨型錫杯地標',
+      desc: '五位台灣學員在吉隆坡 Royal Selangor 戶外巨型錫鑞杯地標前合影，認識百年傳統工藝的品牌轉型故事。',
+      img: './assets/images/retro-15.jpg'
     },
     {
       id: 16,
       category: 'culture',
       categoryLabel: '文化體驗足跡',
-      title: '鬼仔巷（Kwai Chai Hong）百年壁畫街區文化漫步',
-      desc: '走進吉隆坡老城區鬼仔巷，在南洋華人歷史街景中記錄跨國夥伴交流的珍貴瞬間。',
-      img: './assets/images/retro-16.png'
+      title: '吉隆坡道地沙嗲（Satay）與南洋夜市美食交流',
+      desc: '與馬來西亞夥伴圍坐大圓桌共享炭烤沙嗲、參巴醬烤魚與新鮮椰子水，在道地美食中拉近彼此距離。',
+      img: './assets/images/retro-16.jpg'
     },
     {
       id: 17,
       category: 'culture',
       categoryLabel: '文化體驗足跡',
-      title: 'Aquaria KLCC 城中城水族館與南洋道地美食交流',
-      desc: '走訪 Aquaria KLCC 並與馬來西亞夥伴共享道地南洋美食，在文化體驗與陪伴中收穫滿滿。',
-      img: './assets/images/retro-17.png'
+      title: '巴生經典砂鍋肉骨茶（Bak Kut Teh）南洋飲食體驗',
+      desc: '品嚐藥材香氣濃郁的道地砂鍋肉骨茶與油條，在充滿人情味的餐桌上聆聽南洋華人文化故事。',
+      img: './assets/images/retro-17.jpg'
     }
   ];
 
@@ -384,76 +384,76 @@
 
   renderRetroGrid();
 
-  // 6. 2027 Kuala Lumpur 9-Day Itinerary Data & Controls (local assets)
+  // 6. 2027 Kuala Lumpur 9-Day Itinerary Data & Controls (using real photos)
   const itineraryDays = [
     {
       day: 1,
       date: 'DAY 01｜7/17（六）',
       title: '啟程吉隆坡與四地青年破冰歡迎夜',
-      img: './assets/images/retro-13.png',
+      img: './assets/images/hero-kl-towers.jpg',
       morning: '桃園國際機場集合出發，搭乘班機直飛馬來西亞吉隆坡國際機場（KUL）。',
-      afternoon: '抵達吉隆坡並辦理飯店入住，四地（台、港、新、馬）學員正式線下會師與校園巡禮。',
+      afternoon: '抵達吉隆坡並辦理飯店入住，四地（台、港、新、馬）學員正式線下會師與認識吉隆坡城市脈動。',
       evening: '開幕歡迎晚宴（Welcome Dinner）與跨文化破冰工作坊，確立小組合作公約。'
     },
     {
       day: 2,
       date: 'DAY 02｜7/18（日）',
-      title: '商業議題拆解與設計思考深度工作坊',
-      img: './assets/images/retro-01.png',
-      morning: '核心課程（一）：東協市場趨勢解析與設計思考（Design Thinking）問題定義工作坊。',
-      afternoon: '各跨國小組針對指定商業挑戰進行假設建構，規劃吉隆坡在地田野訪談路線與問卷。',
+      title: '全英文互動引導與商業議題拆解工作坊',
+      img: './assets/images/retro-01.jpg',
+      morning: '核心課程（一）：全英文破冰互動與東協市場趨勢解析，建立跨文化溝通信心。',
+      afternoon: '設計思考（Design Thinking）問題定義工作坊，各跨國小組針對指定商業挑戰進行假設建構。',
       evening: '小組晚餐交流與訪談模擬演練，由隨隊導師進行首輪方向檢核。'
     },
     {
       day: 3,
       date: 'DAY 03｜7/19（一）',
       title: '東南亞標竿企業參訪（一）：POS Malaysia 智慧物流',
-      img: './assets/images/retro-11.png',
+      img: './assets/images/retro-11.jpg',
       morning: '參訪馬來西亞國家郵政 POS Malaysia 智慧物流與永續營運園區，直擊東協配送核心。',
       afternoon: '與企業主管進行全英文 Q&A 座談，深入觀察「科技 × 永續 × 以人為本」的企業文化。',
-      evening: '道地南洋風味晚餐與小組洞察收斂會議。'
+      evening: '巴生經典砂鍋肉骨茶南洋美食體驗與小組洞察收斂會議。'
     },
     {
       day: 4,
       date: 'DAY 04｜7/20（二）',
-      title: '團隊協作實戰：靜音建塔挑戰與在地田野調查',
-      img: './assets/images/retro-06.png',
-      morning: '跨文化團隊協作工作坊：透過建高塔與承重橋靜音挑戰，淬鍊雙向回饋與領導力應變。',
-      afternoon: '分組前往吉隆坡核心商業區執行第一線使用者訪談與行為觀察，繪製顧客旅程地圖。',
+      title: '團隊協作實戰：報紙高塔與承重橋靜音挑戰',
+      img: './assets/images/retro-06.jpg',
+      morning: '跨文化團隊協作工作坊：透過報紙高塔與承重橋挑戰，淬鍊雙向回饋、資源配置與領導力應變。',
+      afternoon: '結構穩定度測試與「慶賀失敗」團隊反思工作坊，將協作洞察轉化為商業專題分工機制。',
       evening: '創意發想（Ideation）衝刺夜，產出三組核心服務創新概念提案。'
     },
     {
       day: 5,
       date: 'DAY 05｜7/21（三）',
-      title: '標竿學研參訪（二）：雙威大學與 eLearningMinds',
-      img: './assets/images/retro-12.png',
-      morning: '參訪雙威大學（Sunway University）創新創業生態系與數位學習機構 eLearningMinds。',
+      title: '標竿企業參訪（二）：CloudMile 萬里雲與雲端 AI 應用',
+      img: './assets/images/retro-12.jpg',
+      morning: '參訪亞洲領先雲端與 AI 科技企業 CloudMile 萬里雲吉隆坡辦公室，了解東南亞數位轉型實戰。',
       afternoon: '商業模式畫布（Business Model Canvas）實戰工作坊，驗證營收結構與成本可行性。',
       evening: '期中提案預演（Mid-term Checkpoint），接受跨國業師群針對商業邏輯的壓力測試。'
     },
     {
       day: 6,
       date: 'DAY 06｜7/22（四）',
-      title: '大馬多元文化巡禮：黑風洞、錫蠟館與鬼仔巷',
-      img: './assets/images/retro-14.png',
-      morning: '參訪馬來西亞文化地標黑風洞（Batu Caves）與 Aquaria KLCC，認識多元族群與生態故事。',
-      afternoon: '走訪皇家雪蘭莪錫蠟館（Royal Selangor）與百年壁畫街區鬼仔巷（Kwai Chai Hong）。',
-      evening: '吉隆坡道地美食文化探索，與跨國隊友共享南洋風味佳餚。'
+      title: '大馬多元文化巡禮：黑風洞、皇家雪蘭莪錫蠟館與夜市美食',
+      img: './assets/images/retro-14.jpg',
+      morning: '參訪馬來西亞知名文化地標黑風洞（Batu Caves），認識多元族群與宗教共融歷史。',
+      afternoon: '走訪皇家雪蘭莪錫蠟館（Royal Selangor），體驗百年錫鑞工藝與品牌轉型故事。',
+      evening: '吉隆坡道地沙嗲與南洋夜市美食交流，與跨國隊友共享道地佳餚。'
     },
     {
       day: 7,
       date: 'DAY 07｜7/23（五）',
-      title: '原型設計迭代與業師一對一診斷日',
-      img: './assets/images/retro-02.png',
+      title: '原型設計迭代與業師圓桌一對一診斷日',
+      img: './assets/images/retro-02.jpg',
       morning: '服務藍圖（Service Blueprint）與 MVP 最小可行性產品原型製作與視覺化設計。',
-      afternoon: 'Mentor Clinic 業師一對一深度輔導，精修全英文 Pitch 簡報架構與財務預估數據。',
+      afternoon: '圓桌導師一對一深度輔導，精修全英文 Pitch 簡報架構與財務預估數據。',
       evening: '最終簡報全真模擬與台詞打磨，各小組全力衝刺迎接決賽日。'
     },
     {
       day: 8,
       date: 'DAY 08｜7/24（六）',
       title: '2027 海外班 Final Pitch 總決賽與結業晚宴',
-      img: './assets/images/retro-04.png',
+      img: './assets/images/retro-03.jpg',
       morning: '2027 NXT Fresh 海外班總決賽正式登場！各跨國團隊進行 8 分鐘全英文提案與評審問答。',
       afternoon: '評審團總講評、頒獎典禮與結訓證書頒發，記錄四地青年並肩成長的榮耀時刻。',
       evening: '盛大結業惜別晚宴（Gala Dinner）與跨國同儕深度感恩交流之夜。'
@@ -462,7 +462,7 @@
       day: 9,
       date: 'DAY 09｜7/25（日）',
       title: '跨文化領導力總結與滿載榮耀返台',
-      img: './assets/images/retro-10.png',
+      img: './assets/images/retro-10.jpg',
       morning: '台灣代表隊結訓反思工作坊，規劃返台後「溫叨」社群分享與 40 小時公益回饋行動藍圖。',
       afternoon: '整理行囊前往吉隆坡國際機場，辦理登機手續。',
       evening: '平安飛抵台灣桃園國際機場，開啟延續社會影響力的下一段旅程。'
@@ -739,7 +739,7 @@
   renderTasksGrid();
   updateTaskSelectionSummary();
 
-  // 8. 2025 Overseas Cohort Alumni Real Testimonials (Ordered by conversion pain points, 3 top + 2 bottom centered on desktop)
+  // 8. 2025 Overseas Cohort Alumni Real Testimonials (with real studio portraits & conversion-optimized order)
   const alumniTestimonials = [
     {
       name: '吳玟璇',
@@ -749,7 +749,7 @@
       quote: '這不只是單純的跨國交流，更是一場自我突破、視野開拓與價值重塑的旅程。',
       summary: '平常生活很少有機會使用英文對話，但這趟旅程讓我鼓起勇氣與馬來西亞學員全英文交流。從一開始的緊張，到後來能順暢傳達觀點、看見對方點頭理解的那一刻，充滿極大成就感！透過三天全英工作坊的角色互換挑戰與企業參訪，我學會換位思考與跨文化協作，深刻體會溝通表達正是未來職場不可或缺的核心能力。',
       fullText: '平常生活很少有機會使用英文對話，但這趟旅程讓我鼓起勇氣與馬來西亞學員全英文交流。從一開始的緊張，到後來能順暢傳達觀點、看見對方點頭理解的那一刻，讓我獲得極大的自信與成就感。透過三天全英工作坊的角色互換挑戰與企業參訪，我不僅學會換位思考與跨文化協作，更深刻體會到溝通表達與自我認知是未來職場不可或缺的核心能力。',
-      avatar: './assets/images/avatar-wu.png'
+      avatar: './assets/images/avatar-wu.jpg'
     },
     {
       name: '林柏丞',
@@ -759,7 +759,7 @@
       quote: '唯有勇敢跳脫舒適圈，才有機會看見自己的潛能；每一天都像是一面鏡子，映照出未曾注意的盲點與可能性。',
       summary: '從抱著「試試看」的心態遞出申請書，到二審英文面試全力以赴，這趟旅程徹底改變了我對團隊合作的認知。在建高塔與承重橋的靜音挑戰中，我體會到單向指令容易產生挫折，唯有清晰的討論框架與雙向回饋才能發揮最大戰力。參訪雙威大學與 POS Malaysia 更讓我驚艷於「科技×永續×以人為本」的企業文化，為我的產學與顧問職涯注入滿滿養分。',
       fullText: '從一開始抱著「試試看」的心態遞出申請書，到二審英文面試全力以赴，這趟旅程徹底改變了我對團隊合作的認知。在建高塔與承重橋的靜音挑戰中，我體會到單向指令容易產生挫折，唯有清晰的討論框架與雙向回饋才能發揮最大戰力。參訪雙威大學與 POS Malaysia 更讓我驚艷於「科技×永續×以人為本」的企業文化，為我未來的產學與顧問職涯注入滿滿養分。',
-      avatar: './assets/images/avatar-lin.png'
+      avatar: './assets/images/avatar-lin.jpg'
     },
     {
       name: '鄭雅竹',
@@ -769,7 +769,7 @@
       quote: '世界真的很大，每個人都在自己的專業領域閃閃發光；這趟旅程讓我意識到，我也該勇敢走出自己的道路。',
       summary: '馬來西亞學員在課堂上勇於提問、不怕犯錯的主動性，以及流利切換多國語言的國際視野，帶給我極大震撼，也讓我反思過去是否過得太安逸。在領導力挑戰中臨時擔任 Leader 的衝擊，讓我明白優秀的管理者除了執行力，更需要換位思考與臨場應變。回台後，我不再退縮在沉默裡，而是更堅定地強化英文與管理思維，朝更具挑戰的職涯目標前進。',
       fullText: '馬來西亞學員在課堂上勇於提問、不怕犯錯的主動性，以及流利切換多國語言的國際視野，帶給我極大震撼，也讓我反思過去是否過得太安逸。在領導力挑戰中臨時擔任 Leader 的衝擊，讓我明白想成為優秀的管理者，除了執行力，更需要換位思考與臨場應變。回台後，我不再退縮在沉默裡，而是更堅定地強化英文與管理思維，朝更具挑戰的職涯目標前進。',
-      avatar: './assets/images/avatar-zheng.png'
+      avatar: './assets/images/avatar-zheng.jpg'
     },
     {
       name: '沈于暄',
@@ -779,7 +779,7 @@
       quote: '特別喜歡與馬來西亞青年互動的機會，憑藉大家所能表達自我的方式，超越了語言，更多的是願意敞開心胸接納彼此的熱情。',
       summary: '2017 年我曾因見習踏上創辦人溫世仁先生設立的檳吉臺校，八年後有幸再次跟著基金會飛往吉隆坡，這份緣分讓我倍感感恩。在工作坊裡，我們一起經歷建塔與橋梁的試錯，甚至在團隊討論中提出「慶賀失敗」的勇氣，這一切都仰賴跨文化夥伴營造的支持氛圍。身為教育工作者，這趟做中學的旅程開拓了我對未來教室與創業生態的想像，我也期許將這份世界風景帶進教室。',
       fullText: '2017 年我曾因見習踏上創辦人溫世仁先生設立的檳吉臺校，八年後有幸再次跟著基金會飛往吉隆坡，這份緣分讓我倍感感恩。在工作坊裡，我們一起經歷建塔與橋梁的試錯，甚至在團隊討論中提出「慶賀失敗」的勇氣，這一切都仰賴跨文化夥伴營造的支持氛圍。身為教育工作者，這趟做中學的旅程開拓了我對未來教室與創業生態的想像，我也期許自己將這份課本以外的世界風景帶進教室，傳遞給更多學生。',
-      avatar: './assets/images/avatar-shen.png'
+      avatar: './assets/images/avatar-shen.jpg'
     },
     {
       name: '蔡佩璇',
@@ -789,7 +789,7 @@
       quote: '從企業參訪的安排、文化體驗所留在心中的感受，還有在地美食與夥伴陪伴，成為我這個夏天最好的回憶。',
       summary: '這次有幸入選馬來西亞組，跟著團隊走進 Aquaria KLCC、皇家雪蘭莪錫蠟館、黑風洞與鬼仔巷，並深入參訪 eLearningMinds 與雙威大學。在密集的團體工作坊與小組互動中，我們不僅紀錄下許多跨國交流的珍貴瞬間，也在文化體驗與企業實地觀察中收穫滿滿，是一段充實又令人難忘的跨國職場培訓之旅。',
       fullText: '這次有幸入選馬來西亞組，跟著團隊走進 Aquaria KLCC、皇家雪蘭莪錫蠟館、黑風洞與鬼仔巷，並深入參訪 eLearningMinds 與雙威大學。在密集的團體工作坊與小組互動中，我們不僅紀錄下許多跨國交流的珍貴瞬間，也在文化體驗與企業實地觀察中收穫滿滿，是一段充實又令人難忘的跨國職場培訓之旅。',
-      avatar: './assets/images/avatar-cai.png'
+      avatar: './assets/images/avatar-cai.jpg'
     }
   ];
 
@@ -809,22 +809,18 @@
       return `
         <article class="swiss-card snap-center shrink-0 w-[85vw] sm:w-[380px] lg:w-[calc(33.333%-1rem)] p-6 sm:p-7 rounded-cta flex flex-col justify-between">
           <div>
-            <!-- Tags -->
             <div class="flex flex-wrap gap-1.5 mb-3.5">
               ${tagsHtml}
             </div>
 
-            <!-- Headline -->
             <h3 class="text-lg font-black text-brand-charcoal leading-snug mb-3.5">
               ${item.headline}
             </h3>
 
-            <!-- Pull Quote -->
             <blockquote class="border-l-4 border-brand-amber bg-brand-surface px-3.5 py-2.5 text-xs sm:text-sm font-bold text-brand-charcoal leading-relaxed mb-4 rounded-r-cta">
               「${item.quote}」
             </blockquote>
 
-            <!-- Body Text -->
             <p id="alumni-text-${idx}" class="text-sm text-neutral-600 leading-relaxed mb-3">
               ${item.summary}
             </p>
@@ -840,9 +836,8 @@
             ` : '<div class="mb-3"></div>'}
           </div>
 
-          <!-- Author Info Footer -->
           <div class="flex items-center gap-3.5 pt-4 border-t border-brand-border mt-auto">
-            <img src="${item.avatar}" alt="${item.name}" class="w-11 h-11 rounded-full object-cover border border-brand-border shrink-0" />
+            <img src="${item.avatar}" alt="${item.name}" class="w-12 h-12 rounded-full object-cover object-top border-2 border-brand-amber/60 shrink-0 bg-neutral-100" />
             <div>
               <div class="text-sm font-black text-brand-charcoal">${item.name}</div>
               <div class="text-xs text-neutral-500 mt-0.5">${item.cohort}</div>
