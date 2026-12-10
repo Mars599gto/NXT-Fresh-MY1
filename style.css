@@ -1,0 +1,59 @@
+/* 2027 NXT Fresh Overseas Program - Swiss Minimalist Business Style */
+body {
+  font-family: 'Inter', 'Noto Sans TC', sans-serif;
+  color: #333333;
+  background-color: #FFFFFF;
+  overflow-x: hidden;
+}
+
+/* Swiss architectural grid hairline helper */
+.swiss-card {
+  border: 1px solid #E5E7EB;
+  background-color: #FFFFFF;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.28s ease;
+}
+
+.swiss-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 36px -12px rgba(51, 51, 51, 0.12);
+  border-color: #333333;
+}
+
+/* Custom subtle scrollbar for horizontal selector on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Tabular numerals for counters & dates */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Accordion smooth transition */
+.faq-answer {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.3s ease;
+}
+.faq-item.open .faq-answer {
+  grid-template-rows: 1fr;
+}
+.faq-answer-inner {
+  overflow: hidden;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .swiss-card,
+  .faq-answer,
+  #hero-parallax-rings {
+    transition: none !important;
+    transform: none !important;
+  }
+}

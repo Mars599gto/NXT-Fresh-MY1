@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2027 NXT Fresh 人才培育計畫｜海外班課程（馬來西亞吉隆坡）</title>
+  <meta name="description" content="溫世仁文教基金會誠摯邀請 2020–2026 年 NXT Fresh 台灣班結訓學員挑戰 2027 海外班！代表台灣與香港、新加坡、馬來西亞青年組隊解題，全額補助 9 天 8 夜實戰之旅。" />
+  <!-- Google Fonts: Inter + Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              amber: '#F6AB00',
+              amberDark: '#DC9700',
+              charcoal: '#333333',
+              charcoalSoft: '#4A4A4A',
+              surface: '#F8F9FA',
+              border: '#E5E7EB',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'Noto Sans TC', 'sans-serif'],
+          },
+          borderRadius: {
+            cta: '4px',
+          }
+        }
+      }
+    };
+  </script>
+  <!-- Local Custom Styles -->
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body class="antialiased selection:bg-brand-amber selection:text-brand-charcoal">
+
+  <!-- Toast Notification -->
+  <div id="toast-container" class="fixed bottom-6 right-6 z-50 pointer-events-none flex flex-col gap-2"></div>
+
+  <!-- 1. Sticky Top Navbar -->
+  <header class="sticky top-0 z-40 h-[72px] w-full bg-white/90 backdrop-blur-md border-b border-brand-border">
+    <div class="max-w-7xl mx-auto h-full px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+      <!-- Brand Identity -->
+      <a href="#" class="flex items-center gap-3 group">
+        <span class="w-3.5 h-3.5 rounded-full bg-brand-amber inline-block transition-transform duration-300 group-hover:scale-125"></span>
+        <span class="text-base sm:text-lg font-extrabold tracking-tight text-brand-charcoal leading-none">
+          NXT Fresh｜海外班
+        </span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-brand-charcoal">
+        <a href="#features" class="hover:text-brand-amberDark transition-colors py-2">培育亮點</a>
+        <a href="#retrospective" class="hover:text-brand-amberDark transition-colors py-2">歷屆海外班回顧</a>
+        <a href="#journey" class="hover:text-brand-amberDark transition-colors py-2">培育旅程與行程</a>
+        <a href="#selection" class="hover:text-brand-amberDark transition-colors py-2">徵選全攻略</a>
+        <a href="#testimonials" class="hover:text-brand-amberDark transition-colors py-2">學長姐見證</a>
+        <a href="#faq" class="hover:text-brand-amberDark transition-colors py-2">補助與義務</a>
+      </nav>
+
+      <!-- Desktop CTA & Mobile Menu Toggle -->
+      <div class="flex items-center gap-3">
+        <a href="https://forms.cloud.microsoft/r/MS4SK4g2XN" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center justify-center bg-brand-amber hover:bg-brand-amberDark text-brand-charcoal font-bold text-sm px-5 py-2.5 rounded-cta transition-colors shadow-sm">
+          立即報名
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="開啟導覽選單"
+                class="lg:hidden p-2.5 rounded-cta border border-brand-border text-brand-charcoal hover:bg-brand-surface transition-colors">
+          <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobile-drawer" class="hidden lg:hidden bg-white border-b border-brand-border shadow-xl">
+      <nav class="px-6 py-5 flex flex-col gap-3 text-base font-bold text-brand-charcoal">
+        <a href="#features" class="mobile-nav-link py-2 border-b border-neutral-100 hover:text-brand-amberDark">培育亮點</a>
+        <a href="#retrospective" class="mobile-nav-link py-2 border-b border-neutral-100 hover:text-brand-amberDark">歷屆海外班回顧</a>
+        <a href="#journey" class="mobile-nav-link py-2 border-b border-neutral-100 hover:text-brand-amberDark">培育旅程與行程</a>
+        <a href="#selection" class="mobile-nav-link py-2 border-b border-neutral-100 hover:text-brand-amberDark">徵選全攻略</a>
+        <a href="#testimonials" class="mobile-nav-link py-2 border-b border-neutral-100 hover:text-brand-amberDark">學長姐見證</a>
+        <a href="#faq" class="mobile-nav-link py-2 hover:text-brand-amberDark">補助與義務</a>
+        <a href="https://forms.cloud.microsoft/r/MS4SK4g2XN" target="_blank" rel="noopener noreferrer"
+           class="mt-2 w-full text-center bg-brand-amber text-brand-charcoal font-bold py-3 rounded-cta">
+          立即填寫報名表（3/21 截止）
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 2. Hero Section -->
+  <section class="relative bg-white border-b border-brand-border overflow-hidden">
+    <!-- Right 42% Solid Amber Color Block on Desktop -->
+    <div class="hidden lg:block absolute top-0 right-0 w-[42%] h-full bg-brand-amber z-0"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+        <!-- Left Content Column (7 cols) -->
+        <div class="lg:col-span-7 lg:pr-10">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 bg-brand-surface border border-brand-border rounded-cta mb-6">
+            <span class="w-2 h-2 rounded-full bg-brand-amber"></span>
+            <span class="text-xs sm:text-sm font-bold tracking-wide text-brand-charcoal">
+              2020–2026 台灣班結訓學員專屬｜全英文實戰
+            </span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-[52px] font-black tracking-tight text-brand-charcoal leading-[1.18] mb-6">
+            啟航吉隆坡：與亞洲青年並肩，定義跨文化領導力
+          </h1>
+
+          <p class="text-base sm:text-lg text-neutral-600 leading-relaxed mb-6 max-w-2xl">
+            溫世仁文教基金會誠摯邀請 2020–2026 年「NXT Fresh 人才培育計畫」台灣班結訓學員挑戰 2027 海外班！代表台灣與香港、新加坡、馬來西亞青年組隊解題，全額補助 9 天 8 夜實戰之旅。
+          </p>
+
+          <div class="border-l-4 border-brand-amber bg-brand-surface p-4 space-y-1.5 text-sm md:text-base text-brand-charcoal max-w-xl mb-8 rounded-r-cta">
+            <div class="flex items-start gap-2">
+              <span class="text-brand-amberDark font-black">•</span>
+              <span><strong class="font-bold">繳交海外班計畫書：</strong>3/2 – 3/28（日）23:59前</span>
+            </div>
+            <div class="flex items-start gap-2">
+              <span class="text-brand-amberDark font-black">•</span>
+              <span><strong class="font-bold">PBL 問題導向線上工作坊：</strong>5/19、5/26、6/2｜18：30 - 21：30</span>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+            <a href="https://forms.cloud.microsoft/r/MS4SK4g2XN" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 bg-brand-amber hover:bg-brand-amberDark text-brand-charcoal font-extrabold text-base px-7 py-4 rounded-cta transition-all shadow-sm">
+              <span>立即填寫報名表（3/21 截止）</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+              </svg>
+            </a>
+            <a href="#selection"
+               class="inline-flex items-center justify-center gap-2 bg-white hover:bg-brand-surface text-brand-charcoal border-2 border-brand-charcoal font-bold text-base px-7 py-3.5 rounded-cta transition-colors">
+              <span>查看徵選攻略與工具</span>
+            </a>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-brand-border flex flex-wrap items-center gap-x-6 gap-y-2 text-xs sm:text-sm font-medium text-neutral-500">
+            <span class="flex items-center gap-1.5">
+              <strong class="text-brand-charcoal font-bold">線上報名：</strong>2027/3/2 – 3/21 23:59
+            </span>
+            <span class="hidden sm:inline text-neutral-300">|</span>
+            <span class="flex items-center gap-1.5">
+              <strong class="text-brand-charcoal font-bold">海外實戰：</strong>2027/7/17（六）– 7/25（二）
+            </span>
+          </div>
+        </div>
+
+        <!-- Right Visual Column (5 cols) -->
+        <div class="lg:col-span-5 relative flex items-center justify-center py-8 lg:py-4 bg-brand-amber lg:bg-transparent rounded-cta lg:rounded-none px-4">
+          <svg id="hero-parallax-rings" class="w-[320px] h-[320px] sm:w-[410px] sm:h-[410px] text-brand-charcoal/25 pointer-events-none select-none transition-transform duration-150 ease-out" viewBox="0 0 420 420" fill="none">
+            <circle cx="210" cy="210" r="204" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 6" />
+            <circle cx="210" cy="210" r="176" stroke="currentColor" stroke-width="1.5" />
+            <circle cx="210" cy="210" r="148" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.5" />
+            <line x1="210" y1="0" x2="210" y2="20" stroke="currentColor" stroke-width="1.5" />
+            <line x1="210" y1="400" x2="210" y2="420" stroke="currentColor" stroke-width="1.5" />
+            <line x1="0" y1="210" x2="20" y2="210" stroke="currentColor" stroke-width="1.5" />
+            <line x1="400" y1="210" x2="420" y2="210" stroke="currentColor" stroke-width="1.5" />
+          </svg>
+
+          <!-- 1:1 Circular Local Image -->
+          <div class="absolute w-[240px] h-[240px] sm:w-[300px] sm:h-[300px] rounded-full overflow-hidden border-4 border-white shadow-2xl bg-neutral-900">
+            <img
+              src="./assets/images/hero-kl-towers.png"
+              alt="馬來西亞吉隆坡雙子星塔 Kuala Lumpur 2027"
+              class="w-full h-full object-cover object-center scale-105 hover:scale-110 transition-transform duration-700"
+            />
+          </div>
+
+          <div class="absolute -bottom-2 sm:bottom-3 right-3 sm:right-2 bg-brand-charcoal text-white px-4 py-3 rounded-cta shadow-xl border border-white/15">
+            <div class="flex items-center gap-2 text-[11px] font-bold tracking-widest text-brand-amber uppercase">
+              <span class="w-2 h-2 rounded-full bg-brand-amber"></span>
+              KUALA LUMPUR, MALAYSIA
+            </div>
+            <div class="text-sm sm:text-base font-extrabold tracking-tight mt-0.5 tabular-nums">
+              2027/7/17 (六) – 7/25 (二)
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Key Metrics Bar -->
+  <section id="metrics-section" class="bg-brand-surface border-b border-brand-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-0 lg:divide-x lg:divide-brand-border">
+        <div class="lg:px-6 flex flex-col justify-between bg-white lg:bg-transparent p-5 lg:p-0 rounded-cta border lg:border-0 border-brand-border">
+          <span class="text-xs font-bold tracking-widest text-neutral-500 uppercase">吉隆坡實體實戰</span>
+          <div class="my-2 flex items-baseline gap-1.5 text-brand-charcoal">
+            <span class="counter text-4xl sm:text-5xl font-black tabular-nums" data-target="9">9</span>
+            <span class="text-xl font-extrabold">天</span>
+            <span class="counter text-4xl sm:text-5xl font-black tabular-nums" data-target="8">8</span>
+            <span class="text-xl font-extrabold">夜</span>
+          </div>
+          <span class="text-xs sm:text-sm font-medium text-neutral-600">7/17（六）– 7/25（二）</span>
+        </div>
+
+        <div class="lg:px-6 flex flex-col justify-between bg-white lg:bg-transparent p-5 lg:p-0 rounded-cta border lg:border-0 border-brand-border">
+          <span class="text-xs font-bold tracking-widest text-neutral-500 uppercase">跨文化團隊組成</span>
+          <div class="my-2 flex items-baseline gap-1.5 text-brand-charcoal">
+            <span class="counter text-4xl sm:text-5xl font-black tabular-nums" data-target="4">4</span>
+            <span class="text-xl font-extrabold">國 / 地區</span>
+          </div>
+          <span class="text-xs sm:text-sm font-medium text-neutral-600">台灣、香港、新加坡、馬來西亞</span>
+        </div>
+
+        <div class="lg:px-6 flex flex-col justify-between bg-white lg:bg-transparent p-5 lg:p-0 rounded-cta border lg:border-0 border-brand-border">
+          <span class="text-xs font-bold tracking-widest text-neutral-500 uppercase">台灣學員錄取名額</span>
+          <div class="my-2 flex items-baseline gap-1.5 text-brand-charcoal">
+            <span class="text-lg font-extrabold">至多</span>
+            <span class="counter text-4xl sm:text-5xl font-black tabular-nums" data-target="5">5</span>
+            <span class="text-xl font-extrabold">名</span>
+          </div>
+          <span class="text-xs sm:text-sm font-medium text-neutral-600">另增列 1–2 名候補學員</span>
+        </div>
+
+        <div class="lg:px-6 flex flex-col justify-between bg-white lg:bg-transparent p-5 lg:p-0 rounded-cta border lg:border-0 border-brand-border">
+          <span class="text-xs font-bold tracking-widest text-neutral-500 uppercase">基金會全額補助</span>
+          <div class="my-2 flex items-baseline gap-1.5 text-brand-charcoal">
+            <span class="counter text-4xl sm:text-5xl font-black text-brand-amberDark tabular-nums" data-target="100">100</span>
+            <span class="text-2xl font-black text-brand-amberDark">%</span>
+            <span class="text-xl font-extrabold">贊助</span>
+          </div>
+          <span class="text-xs sm:text-sm font-medium text-neutral-600">機票、雙人住宿、午早餐及交通</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Core Features Grid (#features) -->
+  <section id="features" class="py-16 sm:py-24 bg-white border-b border-brand-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12 sm:mb-16">
+        <div class="inline-flex items-center gap-2 text-xs font-extrabold tracking-widest uppercase text-brand-amberDark mb-3">
+          <span class="w-6 h-[2px] bg-brand-amber"></span>
+          CORE OBJECTIVES
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-black tracking-tight text-brand-charcoal">
+          三大核心培育目標，打造跨國實戰競爭力
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Card 01 -->
+        <article class="swiss-card group relative rounded-cta overflow-hidden flex flex-col">
+          <div class="aspect-[16/10] w-full overflow-hidden bg-neutral-100 border-b border-brand-border">
+            <img
+              src="./assets/images/feature-01-workshop.png"
+              alt="實務解題工作坊"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+          <div class="p-7 flex-1 flex flex-col">
+            <div class="text-xs font-extrabold tracking-widest text-brand-amberDark mb-2">
+              01 / 實務解題
+            </div>
+            <h3 class="text-xl font-black text-brand-charcoal mb-3 leading-snug">
+              深化實務能力，定錨職涯發展
+            </h3>
+            <p class="text-sm text-neutral-600 leading-relaxed flex-1">
+              透過真實企業商業議題與 PBL 問題導向學習，在有限時間內進行市場拆解、敏捷迭代與全英文商務提案，強化職場即戰力與未來職涯方向。
+            </p>
+          </div>
+          <div class="h-1.5 w-full bg-brand-amber scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300"></div>
+        </article>
+
+        <!-- Card 02 -->
+        <article class="swiss-card group relative rounded-cta overflow-hidden flex flex-col">
+          <div class="aspect-[16/10] w-full overflow-hidden bg-neutral-100 border-b border-brand-border">
+            <img
+              src="./assets/images/feature-02-leadership.png"
+              alt="跨文化團隊協作"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+          <div class="p-7 flex-1 flex flex-col">
+            <div class="text-xs font-extrabold tracking-widest text-brand-amberDark mb-2">
+              02 / 跨文化領導
+            </div>
+            <h3 class="text-xl font-black text-brand-charcoal mb-3 leading-snug">
+              拓展全球視野，培育跨文化領導力
+            </h3>
+            <p class="text-sm text-neutral-600 leading-relaxed flex-1">
+              與來自香港、新加坡與馬來西亞的優秀青年深度混編組隊，在多元文化視角與溝通節奏中建立共識，淬鍊跨國協作與帶領團隊的核心影響力。
+            </p>
+          </div>
+          <div class="h-1.5 w-full bg-brand-amber scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300"></div>
+        </article>
+
+        <!-- Card 03 -->
+        <article class="swiss-card group relative rounded-cta overflow-hidden flex flex-col">
+          <div class="aspect-[16/10] w-full overflow-hidden bg-neutral-100 border-b border-brand-border">
+            <img
+              src="./assets/images/feature-03-impact.png"
+              alt="公益回饋與社會影響力"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+          <div class="p-7 flex-1 flex flex-col">
+            <div class="text-xs font-extrabold tracking-widest text-brand-amberDark mb-2">
+              03 / 公益回饋
+            </div>
+            <h3 class="text-xl font-black text-brand-charcoal mb-3 leading-snug">
+              實踐公益回饋，延續社會影響力
+            </h3>
+            <p class="text-sm text-neutral-600 leading-relaxed flex-1">
+              秉持「溫叨」社群共好精神，將海外所學帶回台灣校園與 NXT Fresh 培育體系，透過經驗分享、學長姐引導與公益服務擴大青年正向影響力。
+            </p>
+          </div>
+          <div class="h-1.5 w-full bg-brand-amber scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Previous Cohort Retrospective (#retrospective) -->
+  <section id="retrospective" class="py-16 sm:py-24 bg-brand-surface border-b border-brand-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+        <div>
+          <div class="inline-flex items-center gap-2 text-xs font-extrabold tracking-widest uppercase text-brand-amberDark mb-3">
+            <span class="w-6 h-[2px] bg-brand-amber"></span>
+            ARCHIVES &amp; MOMENTS
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-black tracking-tight text-brand-charcoal">
+            歷屆馬來西亞海外班精彩回顧
+          </h2>
+          <p class="text-sm sm:text-base text-neutral-600 mt-2">
+            點擊任一張紀實照片開啟高清燈箱檢視，感受四地青年在吉隆坡的實戰熱度與文化交流瞬間。
+          </p>
+        </div>
+
+        <div id="retro-filters" class="flex flex-wrap gap-2">
+          <button type="button" data-filter="all" class="retro-filter-btn active px-4 py-2 text-xs sm:text-sm font-bold rounded-cta bg-brand-charcoal text-white border border-brand-charcoal transition-colors">
+            全部回顧 (17)
+          </button>
+          <button type="button" data-filter="workshop" class="retro-filter-btn px-4 py-2 text-xs sm:text-sm font-bold rounded-cta bg-white text-brand-charcoal border border-brand-border hover:border-brand-charcoal transition-colors">
+            工作坊紀實 (4)
+          </button>
+          <button type="button" data-filter="teamwork" class="retro-filter-btn px-4 py-2 text-xs sm:text-sm font-bold rounded-cta bg-white text-brand-charcoal border border-brand-border hover:border-brand-charcoal transition-colors">
+            團隊合作課程 (6)
+          </button>
+          <button type="button" data-filter="company" class="retro-filter-btn px-4 py-2 text-xs sm:text-sm font-bold rounded-cta bg-white text-brand-charcoal border border-brand-border hover:border-brand-charcoal transition-colors">
+            企業參訪回顧 (2)
+          </button>
+          <button type="button" data-filter="culture" class="retro-filter-btn px-4 py-2 text-xs sm:text-sm font-bold rounded-cta bg-white text-brand-charcoal border border-brand-border hover:border-brand-charcoal transition-colors">
+            文化體驗足跡 (5)
+          </button>
+        </div>
+      </div>
+
+      <div id="retro-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-sm flex items-center justify-center p-4 sm:p-6" role="dialog" aria-modal="true">
+    <div class="relative max-w-4xl w-full bg-white rounded-cta overflow-hidden shadow-2xl border border-neutral-700">
+      <div class="flex items-center justify-between px-5 py-3.5 bg-brand-charcoal text-white">
+        <div class="flex items-center gap-3">
+          <span id="lb-category" class="px-2.5 py-0.5 text-xs font-extrabold bg-brand-amber text-brand-charcoal rounded-cta"></span>
+          <span id="lb-counter" class="text-xs font-mono text-neutral-300">1 / 17</span>
+        </div>
+        <button id="lb-close" type="button" aria-label="關閉預覽" class="p-1.5 text-neutral-300 hover:text-white rounded-cta">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="relative bg-neutral-900 aspect-[16/10] max-h-[65vh] w-full flex items-center justify-center overflow-hidden">
+        <img id="lb-img" src="" alt="" class="w-full h-full object-cover" />
+        <button id="lb-prev" type="button" aria-label="上一張"
+                class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-cta bg-brand-charcoal/80 hover:bg-brand-amber text-white hover:text-brand-charcoal flex items-center justify-center transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
+          </svg>
+        </button>
+        <button id="lb-next" type="button" aria-label="下一張"
+                class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-cta bg-brand-charcoal/80 hover:bg-brand-amber text-white hover:text-brand-charcoal flex items-center justify-center transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="p-5 sm:p-6 bg-white">
+        <h3 id="lb-title" class="text-lg sm:text-xl font-black text-brand-charcoal mb-1.5"></h3>
+        <p id="lb-desc" class="text-sm text-neutral-600 leading-relaxed"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. 50/50 Dual-Color Split (#journey) -->
+  <section id="journey" class="border-b border-brand-border">
+    <div class="grid grid-cols-1 lg:grid-cols-2">
+      <!-- Left 50% White -->
+      <div class="bg-white px-6 sm:px-12 lg:px-16 py-16 sm:py-24 flex flex-col justify-center border-b lg:border-b-0 lg:border-r border-brand-border">
+        <div class="max-w-xl mx-auto lg:mr-0 w-full">
+          <div class="inline-flex items-center gap-2 text-xs font-extrabold tracking-widest uppercase text-brand-amberDark mb-3">
+            <span class="w-6 h-[2px] bg-brand-amber"></span>
+            TRAINING ROADMAP
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-black tracking-tight text-brand-charcoal mb-4">
+            三階段培育旅程
+          </h2>
+          <p class="text-sm sm:text-base text-neutral-600 mb-10 leading-relaxed">
+            從台灣線上暖身破冰、跨國 PBL 議題共創，到親赴吉隆坡展開 9 天高強度全英文實戰，循序漸進建立跨文化合作默契。
+          </p>
+
+          <div class="relative pl-8 border-l-2 border-brand-charcoal space-y-8">
+            <div class="relative">
+              <span class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-brand-amber border-4 border-white ring-2 ring-brand-charcoal"></span>
+              <div class="inline-block px-2.5 py-0.5 bg-brand-surface border border-brand-border text-xs font-extrabold text-brand-charcoal rounded-cta mb-2">
+                基礎培育 01｜線上自主學習
+              </div>
+              <h3 class="text-lg sm:text-xl font-black text-brand-charcoal mb-3">
+                5/12 – 6/13｜4C 線上課程（數位學習平台）
+              </h3>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                <div class="p-3.5 bg-brand-surface border border-brand-border rounded-cta">
+                  <div class="text-sm font-extrabold italic text-neutral-600 leading-tight mb-1.5">
+                    <span class="text-[#D99600] font-black">C</span>orrect Mindset
+                  </div>
+                  <p class="text-xs text-neutral-600 leading-relaxed">
+                    具備當責精神及能在職場中展現合宜合時的工作態度
+                  </p>
+                </div>
+                <div class="p-3.5 bg-brand-surface border border-brand-border rounded-cta">
+                  <div class="text-sm font-extrabold italic text-neutral-600 leading-tight mb-1.5">
+                    <span class="text-[#D99600] font-black">C</span>lear Communication
+                  </div>
+                  <p class="text-xs text-neutral-600 leading-relaxed">
+                    具備獨立思考及有效溝通技巧，以解決問題並完成任務
+                  </p>
+                </div>
+                <div class="p-3.5 bg-brand-surface border border-brand-border rounded-cta">
+                  <div class="text-sm font-extrabold italic text-neutral-600 leading-tight mb-1.5">
+                    <span class="text-[#D99600] font-black">C</span>omplete Documentation
+                  </div>
+                  <p class="text-xs text-neutral-600 leading-relaxed">
+                    具備良好組織能力，能正確傳達工作重點及完備資料，進而提升效率
+                  </p>
+                </div>
+                <div class="p-3.5 bg-brand-surface border border-brand-border rounded-cta">
+                  <div class="text-sm font-extrabold italic text-neutral-600 leading-tight mb-1.5">
+                    <span class="text-[#D99600] font-black">C</span>onsistent Tracking
+                  </div>
+                  <p class="text-xs text-neutral-600 leading-relaxed">
+                    具備有效規劃工作優先順序及追蹤進度的能力，以如期完成所有專案
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="relative">
+              <span class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-brand-amber border-4 border-white ring-2 ring-brand-charcoal"></span>
+              <div class="inline-block px-2.5 py-0.5 bg-brand-surface border border-brand-border text-xs font-extrabold text-brand-charcoal rounded-cta mb-2">
+                基礎培育 02｜跨國線上組隊共創
+              </div>
+              <h3 class="text-lg sm:text-xl font-black text-brand-charcoal mb-1">
+                5/19、5/26、6/2｜PBL 問題導向線上工作坊
+              </h3>
+              <p class="text-sm text-neutral-600 leading-relaxed">
+                與香港、新加坡、馬來西亞組員線上首次會師！透過三次晚間密集工作坊進行議題定義、田野資料蒐集與初步架構收斂，提前磨合跨國團隊分工。
+              </p>
+            </div>
+
+            <div class="relative">
+              <span class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-brand-charcoal border-4 border-brand-amber ring-2 ring-brand-charcoal"></span>
+              <div class="inline-block px-2.5 py-0.5 bg-brand-amber text-xs font-extrabold text-brand-charcoal rounded-cta mb-2">
+                進階培育 03｜吉隆坡全英文實戰
+              </div>
+              <h3 class="text-lg sm:text-xl font-black text-brand-charcoal mb-1">
+                7/17 – 7/25｜馬來西亞實戰工作坊
+              </h3>
+              <p class="text-sm text-neutral-600 leading-relaxed">
+                前進馬來西亞吉隆坡！結合在地企業參訪、文化體驗探索、導師一對一諮詢與最終全英文商業提案競賽（Final Pitch），展現四地青年共創成果。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right 50% Amber Yellow -->
+      <div class="bg-brand-amber px-6 sm:px-12 lg:px-16 py-16 sm:py-24 flex flex-col justify-center">
+        <div class="max-w-xl mx-auto lg:ml-0 w-full">
+          <div class="inline-flex items-center gap-2 text-xs font-extrabold tracking-widest uppercase text-brand-charcoal/80 mb-3">
+            <span class="w-6 h-[2px] bg-brand-charcoal"></span>
+            KUALA LUMPUR ITINERARY
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-black tracking-tight text-brand-charcoal mb-6">
+            2027 吉隆坡 9 天 8 夜行程
+          </h2>
+
+          <div id="day-pills" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-2 mb-5"></div>
+
+          <div class="bg-white rounded-cta shadow-xl border border-brand-charcoal/15 overflow-hidden">
+            <div class="relative h-44 sm:h-52 w-full bg-neutral-900 overflow-hidden">
+              <img id="day-banner-img" src="./assets/images/retro-13.png" alt="行程參考照片" class="w-full h-full object-cover transition-all duration-300" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent"></div>
+              <div class="absolute bottom-4 left-5 right-5 flex items-end justify-between text-white">
+                <div>
+                  <span id="day-date-badge" class="inline-block px-2.5 py-0.5 bg-brand-amber text-brand-charcoal text-xs font-black rounded-cta mb-1">
+                    DAY 01｜7/17（六）
+                  </span>
+                  <h3 id="day-theme-title" class="text-lg sm:text-xl font-black leading-snug">
+                    啟程吉隆坡與跨國破冰之夜
+                  </h3>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-6 space-y-4">
+              <div class="flex items-start gap-3.5 pb-3.5 border-b border-brand-border">
+                <span class="shrink-0 w-14 text-xs font-extrabold uppercase tracking-wider px-2 py-1 bg-brand-surface text-brand-charcoal rounded-cta text-center">
+                  上午
+                </span>
+                <p id="day-morning" class="text-sm text-neutral-700 font-medium leading-relaxed"></p>
+              </div>
+              <div class="flex items-start gap-3.5 pb-3.5 border-b border-brand-border">
+                <span class="shrink-0 w-14 text-xs font-extrabold uppercase tracking-wider px-2 py-1 bg-brand-surface text-brand-charcoal rounded-cta text-center">
+                  下午
+                </span>
+                <p id="day-afternoon" class="text-sm text-neutral-700 font-medium leading-relaxed"></p>
+              </div>
+              <div class="flex items-start gap-3.5">
+                <span class="shrink-0 w-14 text-xs font-extrabold uppercase tracking-wider px-2 py-1 bg-brand-charcoal text-white rounded-cta text-center">
+                  晚間
+                </span>
+                <p id="day-evening" class="text-sm text-neutral-700 font-medium leading-relaxed"></p>
+              </div>
+
+              <div class="pt-4 mt-2 border-t border-brand-border flex items-center justify-between">
+                <button id="day-prev-btn" type="button"
+                        class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold text-brand-charcoal border border-brand-border hover:border-brand-charcoal rounded-cta transition-colors disabled:opacity-40">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
+                  </svg>
+                  上一天
+                </button>
+                <span id="day-progress-text" class="text-xs font-bold text-neutral-500 tabular-nums">第 1 / 9 天</span>
+                <button id="day-next-btn" type="button"
+                        class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold text-brand-charcoal bg-brand-amber hover:bg-brand-amberDark rounded-cta transition-colors disabled:opacity-40">
+                  下一天
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <p class="text-xs font-medium text-brand-charcoal/80 mt-3">
+            * 實際課程與企業參訪順序將依主辦單位最新行前手冊微調。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Interactive Selection Toolkit (#selection) -->
+  <section id="selection" class="py-16 sm:py-24 bg-white border-b border-brand-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <div class="inline-flex items-center gap-2 text-xs font-extrabold tracking-widest uppercase text-brand-amberDark mb-3">
+          <span class="w-6 h-[2px] bg-brand-amber"></span>
+          APPLICATION TOOLKIT
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-black tracking-tight text-brand-charcoal">
+          2027 徵選全攻略與互動工具箱
+        </h2>
+        <p class="text-sm sm:text-base text-neutral-600 mt-2">
+          掌握關鍵徵選時程，善用下方四項互動工具完成資格快篩、評分拆解、計畫書命名與回饋提案構思。
+        </p>
+      </div>
+
+      <!-- 5-Step Milestone Strip -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 mb-12">
+        <div class="p-4 bg-brand-surface border-l-4 border-brand-amber rounded-cta">
+          <div class="text-[11px] font-black tracking-widest text-brand-amberDark">STEP 01</div>
+          <div class="text-base font-black text-brand-charcoal mt-1">線上報名</div>
+          <div class="text-xs font-bold text-neutral-600 mt-1 tabular-nums">3/2 – 3/21 23:59</div>
+        </div>
+        <div class="p-4 bg-brand-surface border-l-4 border-brand-amber rounded-cta">
+          <div class="text-[11px] font-black tracking-widest text-brand-amberDark">STEP 02</div>
+          <div class="text-base font-black text-brand-charcoal mt-1">初審計畫書</div>
+          <div class="text-xs font-bold text-neutral-600 mt-1 tabular-nums">3/2 – 3/28 23:59</div>
+        </div>
+        <div class="p-4 bg-brand-surface border-l-4 border-brand-charcoal rounded-cta">
+          <div class="text-[11px] font-black tracking-widest text-neutral-500">STEP 03</div>
+          <div class="text-base font-black text-brand-charcoal mt-1">初審公告</div>
+          <div class="text-xs font-bold text-neutral-600 mt-1 tabular-nums">4/16（五）</div>
+        </div>
+        <div class="p-4 bg-brand-surface border-l-4 border-brand-charcoal rounded-cta">
+          <div class="text-[11px] font-black tracking-widest text-neutral-500">STEP 04</div>
+          <div class="text-base font-black text-brand-charcoal mt-1">實體複審面試</div>
+          <div class="text-xs font-bold text-neutral-600 mt-1 tabular-nums">4/24（六）09:30–16:30</div>
+        </div>
+        <div class="p-4 bg-brand-charcoal text-white border-l-4 border-brand-amber rounded-cta">
+          <div class="text-[11px] font-black tracking-widest text-brand-amber">STEP 05</div>
+          <div class="text-base font-black mt-1">初步錄取公告</div>
+          <div class="text-xs font-bold text-neutral-300 mt-1 tabular-nums">4/28（三）</div>
+        </div>
+      </div>
+
+      <!-- 4 Interactive Tabs Navigation -->
+      <div class="border border-brand-border rounded-cta bg-brand-surface overflow-hidden shadow-sm">
+        <div role="tablist" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-b border-brand-border bg-white">
+          <button type="button" role="tab" data-tab="tab-eligibility"
+                  class="toolkit-tab active text-left px-5 py-4 border-b-2 border-brand-amber bg-brand-surface font-black text-sm text-brand-charcoal transition-colors">
+            <span class="block text-[11px] font-extrabold text-brand-amberDark mb-0.5">TOOL 01</span>
+            01. 30 秒報名資格快篩
+          </button>
+          <button type="button" role="tab" data-tab="tab-scoring"
+                  class="toolkit-tab text-left px-5 py-4 border-b-2 border-transparent hover:bg-brand-surface/60 font-bold text-sm text-neutral-600 transition-colors">
+            <span class="block text-[11px] font-extrabold text-neutral-400 mb-0.5">TOOL 02</span>
+            02. 初複審評分權重解析
+          </button>
+          <button type="button" role="tab" data-tab="tab-filename"
+                  class="toolkit-tab text-left px-5 py-4 border-b-2 border-transparent hover:bg-brand-surface/60 font-bold text-sm text-neutral-600 transition-colors">
+            <span class="block text-[11px] font-extrabold text-neutral-400 mb-0.5">TOOL 03</span>
+            03. 計畫書檔名一鍵生成
+          </button>
+          <button type="button" role="tab" data-tab="tab-tasks"
+                  class="toolkit-tab text-left px-5 py-4 border-b-2 border-transparent hover:bg-brand-surface/60 font-bold text-sm text-neutral-600 transition-colors">
+            <span class="block text-[11px] font-extrabold text-neutral-400 mb-0.5">TOOL 04</span>
+            04. 溫叨回饋任務靈感庫
+          </button>
+        </div>
+
+        <div class="p-6 sm:p-10 bg-white">
+          <!-- TAB 01 -->
+          <div id="tab-eligibility" class="toolkit-panel">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              <div class="lg:col-span-7 space-y-4">
+                <h3 class="text-xl sm:text-2xl font-black text-brand-charcoal">
+                  勾選確認 4 項基本條件，立即解鎖報名資格狀態
+                </h3>
+                <p class="text-sm text-neutral-600">
+                  海外班採全英文團隊協作與高密度訓練，請逐項核對您是否符合下列招募規範：
+                </p>
+
+                <div class="space-y-3 pt-2">
+                  <label class="flex items-start gap-3.5 p-4 border border-brand-border rounded-cta hover:border-brand-charcoal cursor-pointer transition-colors bg-brand-surface/50">
+                    <input type="checkbox" class="elig-check mt-1 w-5 h-5 accent-brand-amber rounded cursor-pointer" />
+                    <div>
+                      <span class="font-bold text-brand-charcoal text-sm sm:text-base block">
+                        1. 具備 2020–2026 年「NXT Fresh 人才培育計畫」台灣班結訓資格
+                      </span>
+                      <span class="text-xs text-neutral-500">已正式取得基金會頒發之結訓證書，且未曾參與過歷屆海外班正取培育。</span>
+                    </div>
+                  </label>
+
+                  <label class="flex items-start gap-3.5 p-4 border border-brand-border rounded-cta hover:border-brand-charcoal cursor-pointer transition-colors bg-brand-surface/50">
+                    <input type="checkbox" class="elig-check mt-1 w-5 h-5 accent-brand-amber rounded cursor-pointer" />
+                    <div>
+                      <span class="font-bold text-brand-charcoal text-sm sm:text-base block">
+                        2. 具備全英文商務溝通與小組討論能力
+                      </span>
+                      <span class="text-xs text-neutral-500">能以英文進行問題分析、跨文化協調及最終商業簡報提案（建議相當於 CEFR B2 以上）。</span>
+                    </div>
+                  </label>
+
+                  <label class="flex items-start gap-3.5 p-4 border border-brand-border rounded-cta hover:border-brand-charcoal cursor-pointer transition-colors bg-brand-surface/50">
+                    <input type="checkbox" class="elig-check mt-1 w-5 h-5 accent-brand-amber rounded cursor-pointer" />
+                    <div>
+                      <span class="font-bold text-brand-charcoal text-sm sm:text-base block">
+                        3. 可全程參與 5–6 月線上培育與 7/17–7/25 吉隆坡實體行程
+                      </span>
+                      <span class="text-xs text-neutral-500">包含 4/24 實體複審、三次晚間線上工作坊、行前共識會及 9 天 8 夜海外課程（團進團出）。</span>
+                    </div>
+                  </label>
+
+                  <label class="flex items-start gap-3.5 p-4 border border-brand-border rounded-cta hover:border-brand-charcoal cursor-pointer transition-colors bg-brand-surface/50">
+                    <input type="checkbox" class="elig-check mt-1 w-5 h-5 accent-brand-amber rounded cursor-pointer" />
+                    <div>
+                      <span class="font-bold text-brand-charcoal text-sm sm:text-base block">
+                        4. 持有有效中華民國護照（效期至 2028/1/26 後）並承諾履行返台義務
+                      </span>
+                      <span class="text-xs text-neutral-500">同意繳交 NT$8,000 保證金，並於結訓後完成心得分享與 40 小時溫叨志願服務。</span>
+                    </div>
+                  </label>
+                </div>
+              </div>
+
+              <div class="lg:col-span-5">
+                <div id="elig-status-box" class="p-7 rounded-cta border-2 border-brand-border bg-brand-surface transition-all">
+                  <div class="flex items-center justify-between mb-4">
+                    <span class="text-xs font-extrabold uppercase tracking-widest text-neutral-500">資格檢核進度</span>
+                    <span id="elig-count-badge" class="px-3 py-1 bg-brand-charcoal text-white text-xs font-black rounded-cta tabular-nums">
+                      0 / 4 項已確認
+                    </span>
+                  </div>
+                  <h4 id="elig-status-title" class="text-xl font-black text-brand-charcoal mb-2">
+                    請勾選左側條件以檢視報名狀態
+                  </h4>
+                  <p id="elig-status-desc" class="text-sm text-neutral-600 leading-relaxed mb-6">
+                    完成四項資格自我檢核後，系統將為您解鎖專屬報名快速通道與計畫書準備指引。
+                  </p>
+                  <a id="elig-cta-btn" href="https://forms.cloud.microsoft/r/MS4SK4g2XN" target="_blank" rel="noopener noreferrer"
+                     class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-cta font-extrabold text-sm bg-neutral-300 text-neutral-500 pointer-events-none transition-all">
+                    <span>尚有條件未勾選（請完成確認）</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 02 -->
+          <div id="tab-scoring" class="toolkit-panel hidden">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+              <div class="p-6 sm:p-7 border border-brand-border rounded-cta bg-brand-surface/50">
+                <div class="flex items-center justify-between mb-4">
+                  <span class="px-2.5 py-1 bg-brand-amber text-brand-charcoal text-xs font-black rounded-cta">STAGE 01｜書面初審</span>
+                  <span class="text-xs font-bold text-neutral-500">截止日：3/28（日）23:59</span>
+                </div>
+                <h3 class="text-xl font-black text-brand-charcoal mb-2">
+                  個人參選計畫書評分權重（100% + 10% 加分）
+                </h3>
+                <p class="text-xs sm:text-sm text-neutral-600 mb-6">
+                  評審委員將針對動機深度、跨文化視角與返台回饋具體度進行綜合評估：
+                </p>
+
+                <div class="space-y-4">
+                  <div>
+                    <div class="flex justify-between text-sm font-bold mb-1">
+                      <span>1. 參與動機與個人成長期待</span>
+                      <span class="text-brand-charcoal font-black tabular-nums">35%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-neutral-200 rounded-cta overflow-hidden">
+                      <div class="h-full bg-brand-amber" style="width: 35%"></div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="flex justify-between text-sm font-bold mb-1">
+                      <span>2. 過往團隊協作與問題解決經驗</span>
+                      <span class="text-brand-charcoal font-black tabular-nums">25%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-neutral-200 rounded-cta overflow-hidden">
+                      <div class="h-full bg-brand-charcoal" style="width: 25%"></div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="flex justify-between text-sm font-bold mb-1">
+                      <span>3. 「溫叨」返台回饋與社群影響力構想</span>
+                      <span class="text-brand-charcoal font-black tabular-nums">25%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-neutral-200 rounded-cta overflow-hidden">
+                      <div class="h-full bg-brand-charcoal" style="width: 25%"></div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="flex justify-between text-sm font-bold mb-1">
+                      <span>4. 計畫書結構邏輯與英文表達清晰度</span>
+                      <span class="text-brand-charcoal font-black tabular-nums">15%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-neutral-200 rounded-cta overflow-hidden">
+                      <div class="h-full bg-neutral-500" style="width: 15%"></div>
+                    </div>
+                  </div>
+
+                  <div class="pt-3 border-t border-brand-border">
+                    <div class="flex justify-between text-sm font-extrabold text-brand-amberDark mb-1">
+                      <span>★ 額外加分項：結訓後積極參與基金會活動 / 英文檢定證明</span>
+                      <span class="font-black tabular-nums">+10%</span>
+                    </div>
+                    <p class="text-xs text-neutral-500">
+                      曾擔任 NXT Fresh 助教、活動志工或檢附有效英文檢定成績者，最高可獲額外 10% 加分。
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="p-6 sm:p-7 border border-brand-border rounded-cta bg-brand-charcoal text-white flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between mb-4">
+                    <span class="px-2.5 py-1 bg-brand-amber text-brand-charcoal text-xs font-black rounded-cta">STAGE 02｜實體複審</span>
+                    <span class="text-xs font-bold text-neutral-300">4/24（六）09:30–16:30</span>
+                  </div>
+                  <h3 class="text-xl font-black mb-2">
+                    雙語面試與情境個案小組討論
+                  </h3>
+                  <p class="text-xs sm:text-sm text-neutral-300 mb-6">
+                    通過初審者須親自出席台北實體複審，模擬吉隆坡跨國團隊高壓協作現場：
+                  </p>
+
+                  <div class="mb-6">
+                    <div class="flex justify-between text-sm font-bold mb-2">
+                      <span class="text-brand-amber">全英文實戰評量 60%</span>
+                      <span class="text-white">中文深度對談 40%</span>
+                    </div>
+                    <div class="w-full h-4 rounded-cta overflow-hidden flex">
+                      <div class="bg-brand-amber h-full flex items-center justify-center text-[11px] font-black text-brand-charcoal" style="width: 60%">
+                        60% ENGLISH
+                      </div>
+                      <div class="bg-neutral-600 h-full flex items-center justify-center text-[11px] font-black text-white" style="width: 40%">
+                        40% 中文
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="space-y-3">
+                    <div class="p-4 bg-white/10 rounded-cta border border-white/10">
+                      <div class="text-xs font-extrabold text-brand-amber mb-1">模組 A｜情境個案小組討論（Situational Case Discussion）</div>
+                      <p class="text-xs sm:text-sm text-neutral-200 leading-relaxed">
+                        現場抽題並分組進行限時英文商業情境拆解，觀察傾聽引導、觀點整合、衝突協調與時間掌控能力。
+                      </p>
+                    </div>
+                    <div class="p-4 bg-white/10 rounded-cta border border-white/10">
+                      <div class="text-xs font-extrabold text-brand-amber mb-1">模組 B｜評審團個人深度面談</div>
+                      <p class="text-xs sm:text-sm text-neutral-200 leading-relaxed">
+                        針對個人提案亮點、跨文化適應韌性及返台 40 小時公益回饋執行力進行雙語追問。
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 03 -->
+          <div id="tab-filename" class="toolkit-panel hidden">
+            <div class="max-w-3xl mx-auto">
+              <h3 class="text-xl sm:text-2xl font-black text-brand-charcoal mb-2">
+                初審計畫書標準檔名生成器
+              </h3>
+              <p class="text-sm text-neutral-600 mb-6">
+                請於 <strong class="text-brand-charcoal">2027/3/28（日）23:59 前</strong> 將 PDF 計畫書寄至官方信箱，檔名請務必遵循 <code class="px-1.5 py-0.5 bg-brand-surface border border-brand-border rounded text-xs font-bold">2027海外班計畫書_姓名_日期</code> 格式。
+              </p>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+                <div>
+                  <label for="applicant-name" class="block text-xs font-extrabold uppercase tracking-wider text-brand-charcoal mb-2">
+                    參選學員真實姓名
+                  </label>
+                  <input id="applicant-name" type="text" placeholder="例如：吳玟璇" value="王小明"
+                         class="w-full px-4 py-3 border border-brand-border focus:border-brand-charcoal focus:outline-none rounded-cta text-sm font-bold text-brand-charcoal" />
+                </div>
+                <div>
+                  <label for="submission-date" class="block text-xs font-extrabold uppercase tracking-wider text-brand-charcoal mb-2">
+                    預計繳交日期（MMDD）
+                  </label>
+                  <input id="submission-date" type="text" placeholder="例如：0325" value="0325" maxlength="8"
+                         class="w-full px-4 py-3 border border-brand-border focus:border-brand-charcoal focus:outline-none rounded-cta text-sm font-bold text-brand-charcoal tabular-nums" />
+                </div>
+              </div>
+
+              <div class="p-5 bg-brand-surface border-2 border-brand-charcoal rounded-cta space-y-4">
+                <div>
+                  <span class="text-xs font-extrabold text-neutral-500 block mb-1">即時生成標準檔名（建議轉存 PDF 後貼上）：</span>
+                  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-white p-3.5 border border-brand-border rounded-cta">
+                    <code id="generated-filename" class="text-base sm:text-lg font-black text-brand-charcoal break-all">
+                      2027海外班計畫書_王小明_0325
+                    </code>
+                    <button type="button" id="copy-filename-btn"
+                            class="shrink-0 inline-flex items-center justify-center gap-1.5 px-4 py-2 bg-brand-amber hover:bg-brand-amberDark text-brand-charcoal text-xs font-extrabold rounded-cta transition-colors">
+                      複製檔名
+                    </button>
+                  </div>
+                </div>
+
+                <div class="pt-3 border-t border-brand-border flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                  <div>
+                    <span class="text-xs font-extrabold text-neutral-500 block">計畫書寄送指定信箱：</span>
+                    <span class="text-sm font-black text-brand-charcoal">nxtfresh@saylingwen.org</span>
+                  </div>
+                  <button type="button" id="copy-email-btn"
+                          class="shrink-0 inline-flex items-center justify-center gap-1.5 px-4 py-2 bg-brand-charcoal hover:bg-neutral-700 text-white text-xs font-extrabold rounded-cta transition-colors">
+                    複製官方信箱
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 04 -->
+          <div id="tab-tasks" class="toolkit-panel hidden">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-6">
+              <div>
+                <h3 class="text-xl sm:text-2xl font-black text-brand-charcoal">
+                  「溫叨」回饋任務靈感庫（11 項精選行動方案）
+                </h3>
+                <p class="text-sm text-neutral-600 mt-1">
+                  勾選您感興趣的回饋行動，一鍵彙整成計畫書「返台 40 小時公益回饋規劃」草稿大綱！
+                </p>
+              </div>
+
+              <div id="task-category-filters" class="flex flex-wrap gap-2">
+                <button type="button" data-task-cat="all" class="task-cat-btn active px-3.5 py-1.5 text-xs font-bold rounded-cta bg-brand-charcoal text-white">
+                  全部 (11)
+                </button>
+                <button type="button" data-task-cat="計畫推廣" class="task-cat-btn px-3.5 py-1.5 text-xs font-bold rounded-cta bg-brand-surface text-brand-charcoal border border-brand-border">
+                  計畫推廣
+                </button>
+                <button type="button" data-task-cat="社群策劃" class="task-cat-btn px-3.5 py-1.5 text-xs font-bold rounded-cta bg-brand-surface text-brand-charcoal border border-brand-border">
+                  社群策劃
+                </button>
+                <button type="button" data-task-cat="志願導師" class="task-cat-btn px-3.5 py-1.5 text-xs font-bold rounded-cta bg-brand-surface text-brand-charcoal border border-brand-border">
+                  志願導師
+                </button>
+                <button type="button" data-task-cat="企業合作" class="task-cat-btn px-3.5 py-1.5 text-xs font-bold rounded-cta bg-brand-surface text-brand-charcoal border border-brand-border">
+                  企業合作
+                </button>
+              </div>
+            </div>
+
+            <div id="tasks-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-6"></div>
+
+            <div class="p-5 bg-brand-charcoal text-white rounded-cta flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <div class="text-xs font-extrabold text-brand-amber uppercase tracking-wider">
+                  已選取回饋任務：<span id="selected-tasks-count" class="tabular-nums">0</span> 項
+                </div>
+                <p id="selected-tasks-preview" class="text-xs sm:text-sm text-neutral-300 mt-1">
+                  點擊上方任務卡片即可加入您的計畫書大綱清單。
+                </p>
+              </div>
+              <button type="button" id="copy-outline-btn"
+                      class="shrink-0 inline-flex items-center justify-center gap-2 px-5 py-3 bg-brand-amber hover:bg-brand-amberDark text-brand-charcoal text-xs sm:text-sm font-extrabold rounded-cta transition-colors">
+                一鍵複製回饋提案大綱
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. 2025 Overseas Cohort Alumni Real Testimonials (#testimonials) -->
+  <section id="testimonials" class="py-16 sm:py-24 bg-brand-surface border-b border-brand-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-10 sm:mb-12">
+        <div class="inline-flex items-center gap-2 text-xs font-extrabold tracking-widest uppercase text-brand-amberDark mb-3">
+          <span class="w-6 h-[2px] bg-brand-amber"></span>
+          ALUMNI VOICES
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-black tracking-tight text-brand-charcoal mb-3">
+          2025 海外班學長姐真實見證
+        </h2>
+        <p class="text-sm sm:text-base text-neutral-600 leading-relaxed">
+          從猶豫「英文夠不夠好」到站在全英文工作坊自信表達，聽聽去年走進吉隆坡的學長姐，這趟跨國實戰如何突破他們的舒適圈與職涯視野。
+        </p>
+      </div>
+
+      <!-- Cards Container: Mobile horizontal snap scroll, Desktop 3 top + 2 bottom centered -->
+      <div id="alumni-testimonials-grid" class="flex lg:flex-wrap lg:justify-center gap-6 overflow-x-auto lg:overflow-visible pb-4 lg:pb-0 snap-x snap-mandatory scroll-smooth no-scrollbar">
+        <!-- Populated by ./assets/js/app.js -->
+      </div>
+
+      <!-- Mobile Scroll Hint -->
+      <div class="flex lg:hidden justify-center items-center gap-1.5 mt-3 text-xs font-bold text-neutral-500">
+        <span>← 左右滑動看更多 2025 學長姐真實心得 →</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. FAQ Accordion (#faq) -->
+  <section id="faq" class="py-16 sm:py-24 bg-white border-b border-brand-border">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <div class="inline-flex items-center gap-2 text-xs font-extrabold tracking-widest uppercase text-brand-amberDark mb-2">
+          SUBSIDY &amp; OBLIGATIONS
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-black tracking-tight text-brand-charcoal">
+          補助範圍與學員權利義務說明
+        </h2>
+      </div>
+
+      <div id="faq-accordion" class="space-y-3">
+        <!-- FAQ 1 -->
+        <div class="faq-item open bg-white border border-brand-border rounded-cta overflow-hidden">
+          <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-black text-base sm:text-lg text-brand-charcoal hover:bg-brand-surface/50 transition-colors">
+            <span>Q1. 基金會 100% 全額補助涵蓋哪些費用？有哪些項目需自理？</span>
+            <span class="faq-icon shrink-0 w-7 h-7 rounded-cta bg-brand-amber text-brand-charcoal flex items-center justify-center font-black transition-transform duration-200 rotate-45">
+              +
+            </span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <div class="px-6 pb-6 pt-1 text-sm text-neutral-600 leading-relaxed border-t border-neutral-100">
+                <p class="mb-2">
+                  <strong class="text-brand-charcoal">【基金會全額贊助項目】</strong><br />
+                  包含台北—吉隆坡來回經濟艙團體機票、吉隆坡 8 晚雙人房飯店住宿、每日飯店早餐與行程表定午餐（含歡迎與結業晚宴）、課程期間團體接駁交通、企業參訪與課程講師費，以及海外旅行平安保險。
+                </p>
+                <p>
+                  <strong class="text-brand-charcoal">【學員自理項目】</strong><br />
+                  護照申辦規費、部分自由探索時段晚餐、個人海外行動網路漫遊 / SIM 卡，以及個人購物與私人開銷。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item bg-white border border-brand-border rounded-cta overflow-hidden">
+          <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-black text-base sm:text-lg text-brand-charcoal hover:bg-brand-surface/50 transition-colors">
+            <span>Q2. 錄取後需繳交 NT$8,000 保證金，退還條件為何？</span>
+            <span class="faq-icon shrink-0 w-7 h-7 rounded-cta bg-brand-surface text-brand-charcoal flex items-center justify-center font-black transition-transform duration-200">
+              +
+            </span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <div class="px-6 pb-6 pt-1 text-sm text-neutral-600 leading-relaxed border-t border-neutral-100">
+                為確保珍貴海外培育名額不被浪費，正取學員須於錄取通知指定期限內繳交 <strong class="text-brand-charcoal">新台幣 8,000 元整（NT$8,000）</strong> 培訓保證金。只要學員全程參與 5–6 月線上課程、吉隆坡 9 天 8 夜實體培訓（無無故缺席或中途擅自離隊），並於返台後期限內完成所有結訓回饋義務，基金會將於審核通過後 <strong class="text-brand-charcoal">全額無息退還 NT$8,000</strong>。
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item bg-white border border-brand-border rounded-cta overflow-hidden">
+          <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-black text-base sm:text-lg text-brand-charcoal hover:bg-brand-surface/50 transition-colors">
+            <span>Q3. 行前共識會議時間為何？是否提供學校或實習單位公假證明？</span>
+            <span class="faq-icon shrink-0 w-7 h-7 rounded-cta bg-brand-surface text-brand-charcoal flex items-center justify-center font-black transition-transform duration-200">
+              +
+            </span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <div class="px-6 pb-6 pt-1 text-sm text-neutral-600 leading-relaxed border-t border-neutral-100">
+                正取學員須出席 6 月底至 7 月初舉辦之 <strong class="text-brand-charcoal">台灣代表隊行前共識與安全說明會</strong>（確切日期將於錄取公告時同步通知），完成跨國分組簡報預演與出國注意事項確認。凡全程參與培育之學員，基金會均可正式開立 <strong class="text-brand-charcoal">「中英文培訓參與暨公假申請證明函」</strong> 與結訓證書，供學員向學校或暑期實習機構申請公假使用。
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item bg-white border border-brand-border rounded-cta overflow-hidden">
+          <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-black text-base sm:text-lg text-brand-charcoal hover:bg-brand-surface/50 transition-colors">
+            <span>Q4. 結訓返台後需履行哪些推廣與公益回饋義務？</span>
+            <span class="faq-icon shrink-0 w-7 h-7 rounded-cta bg-brand-surface text-brand-charcoal flex items-center justify-center font-black transition-transform duration-200">
+              +
+            </span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <div class="px-6 pb-6 pt-1 text-sm text-neutral-600 leading-relaxed border-t border-neutral-100">
+                結訓學員須於返台後指定期間內完成以下三項回饋任務，以延續 NXT Fresh 公益影響力：
+                <ul class="list-disc pl-5 mt-2 space-y-1 text-brand-charcoal font-medium">
+                  <li><strong>社群公開分享 3 篇貼文：</strong>於個人 Instagram / Facebook / LinkedIn 發布海外班學習洞察與紀實。</li>
+                  <li><strong>撰寫 1,000 字深度成果報告：</strong>繳交至少 1,000 字圖文並茂之結訓心得報告，授權基金會作為年度推廣使用。</li>
+                  <li><strong>完成 40 小時志願服務：</strong>於一年內參與「溫叨」社群活動策劃、校園說明會分享或擔任 NXT Fresh 台灣班輔導學長姐，累計滿 40 小時。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Final CTA & Footer -->
+  <footer class="bg-brand-charcoal text-white">
+    <div class="border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+        <div class="bg-brand-amber text-brand-charcoal rounded-cta p-8 sm:p-12 lg:p-14 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 shadow-2xl">
+          <div class="max-w-2xl">
+            <div class="inline-block px-3 py-1 bg-brand-charcoal text-brand-amber text-xs font-black tracking-widest uppercase rounded-cta mb-4">
+              DEADLINE: 2027/3/21 23:59
+            </div>
+            <h2 class="text-2xl sm:text-4xl font-black tracking-tight leading-tight mb-3">
+              準備好代表台灣，站上亞洲青年實戰舞台了嗎？
+            </h2>
+            <p class="text-sm sm:text-base font-bold text-brand-charcoal/85">
+              僅限 2020–2026 NXT Fresh 台灣班結訓學員報名。立即填寫線上報名表，開啟你的吉隆坡跨文化領袖之旅！
+            </p>
+          </div>
+          <div class="shrink-0 w-full sm:w-auto">
+            <a href="https://forms.cloud.microsoft/r/MS4SK4g2XN" target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-brand-charcoal hover:bg-neutral-800 text-white font-extrabold text-base px-8 py-4 rounded-cta transition-colors shadow-lg">
+              <span>立即前往線上報名</span>
+              <svg class="w-4 h-4 text-brand-amber" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+        <div>
+          <div class="flex items-center gap-2.5 mb-4">
+            <span class="w-3 h-3 rounded-full bg-brand-amber inline-block"></span>
+            <span class="text-lg font-black tracking-tight">2027 NXT Fresh｜海外班</span>
+          </div>
+          <p class="text-xs sm:text-sm text-neutral-400 leading-relaxed">
+            財團法人溫世仁文教基金會主辦，培育具備新服務人才特質與跨文化領導力之亞洲青年領袖。
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-extrabold tracking-widest uppercase text-brand-amber mb-4">快速導覽</h3>
+          <ul class="space-y-2.5 text-sm text-neutral-300">
+            <li><a href="#features" class="hover:text-brand-amber transition-colors">三大核心培育亮點</a></li>
+            <li><a href="#retrospective" class="hover:text-brand-amber transition-colors">歷屆海外班精彩回顧</a></li>
+            <li><a href="#journey" class="hover:text-brand-amber transition-colors">三階段旅程與 9 天行程</a></li>
+            <li><a href="#selection" class="hover:text-brand-amber transition-colors">2027 徵選全攻略工具</a></li>
+            <li><a href="#testimonials" class="hover:text-brand-amber transition-colors">2025 學長姐真實見證</a></li>
+            <li><a href="#faq" class="hover:text-brand-amber transition-colors">補助範圍與義務 FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-extrabold tracking-widest uppercase text-brand-amber mb-4">重要徵選時程</h3>
+          <ul class="space-y-2.5 text-sm text-neutral-300 tabular-nums">
+            <li>線上報名：3/2 – 3/21 23:59</li>
+            <li>計畫書繳交：3/2 – 3/28 23:59</li>
+            <li>初審結果公告：4/16（五）</li>
+            <li>台北實體複審：4/24（六）</li>
+            <li>吉隆坡海外課程：7/17 – 7/25</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-extrabold tracking-widest uppercase text-brand-amber mb-4">聯絡主辦單位</h3>
+          <ul class="space-y-3 text-sm text-neutral-300">
+            <li class="flex items-start gap-2.5">
+              <span class="text-brand-amber font-bold shrink-0">地址</span>
+              <span>台北市樂群二路 267 號 7 樓<br /><span class="text-xs text-neutral-400">財團法人溫世仁文教基金會</span></span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-brand-amber font-bold shrink-0">信箱</span>
+              <a href="mailto:nxtfresh@saylingwen.org" class="hover:text-brand-amber underline underline-offset-4 break-all">
+                nxtfresh@saylingwen.org
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-400">
+        <p>© 2027 財團法人溫世仁文教基金會 Sayling Wen Cultural &amp; Educational Foundation. All Rights Reserved.</p>
+        <p>2027 NXT Fresh Overseas Program · Kuala Lumpur, Malaysia</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Local Interactive Script -->
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>
